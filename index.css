@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.seet-nama{
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+}
+#beranda2{
+    color: white;
+    text-align: center;
+    padding-top:20px;
+}
+#bks-ttgsaya{
+    width: 100%;
+    height:70vh;
+    background-color: brown;
+    margin-top: 20px;
+    display: flex;
+    border-radius: 20px;
+}
+#fto{
+    width:18%;
+    height:25vh;
+    background-color:black;
+    border-radius: 20px;
+    margin-left: 100px;
+    margin-top: 60px;
+}
+#tulis{
+    width: 65%;
+    background-color: black;
+    height: 60vh;
+    border-radius: 20px; 
+    margin-left: 70px;
+    margin-top: 60px;
+    color: white;
+}
+#text{
+    width: 20%;
+    height:5vh;
+    text-align: center;
+    background-color: brown;
+    margin: auto;
+    border-radius: 30px;
+}
+#ttsy{
+    display: none;
+}
+#vsy{
+    display: none;
+    padding-top:10vh;
+}
+.dfmenu{
+    width: 40%;
+    height:4vh;
+    color: white;
+    background-color:rgb(153, 31, 31);
+}
+.dfmenu:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+.tigaisi{
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(121, 19, 19);;
+}
+#header{
+    width: 100%;
+    height: 20vh;
+}
+#container{
+    width: 80%;
+    height: 80vh;
+    background-color: sienna;
+    margin: auto;
+}
+#info-saya{
+    background-color:rgb(121, 19, 19);
+    width: 80%;
+    height: 15vh;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+#menu{
+    width: 80%;
+    height: 5vh;
+    background-color:black;
+    margin: auto;
+    display: flex;
+    padding-top: 5px;
+}
+#gbr-saya{
+    height: 15vh;
+    width: 15vh;
+    background-color:white;
+    border-radius: 100%;
+}
+#nama-saya{
+    width: 85vh;
+    height: 15vh;
+    background-color:rgb(121, 19, 19);
+    
+}
+#login{
+    width:30%;
+    height:50vh;
+    background-color:rgb(70, 1, 1);
+    margin: auto;
+    border-radius:50px;
+    display:block;
+}
+#video{
+    width: 100%;
+    height: 100%;
+    background-color:yellow;
+    display:none;
+}
+#video1{
+    display:block;
+    width: 100%;
+    height: 100%;
+}
+#sgn{
+    text-align: center;
+    padding-top:5vh;
+    color:white;
+}
+#user{
+   width: 70%;
+   height: 40px;
+   text-align: center;
+   margin-left: 15%;
+   background-color: rgb(119, 29, 29);
+   color: white;
+}
+#password{
+    width: 70%;
+    height: 40px;
+    text-align: center;
+    margin-left: 15%;
+    background-color:   rgb(119, 29, 29);
+    color: white;
+}
+#sbn{
+    height: 40px;
+    width:60px;
+    margin-left: 45%;
+    background-color:rgb(59, 10, 10);
+    color: white;
+    border-radius:5px;
+}
+#sbn:hover{
+    color:rgb(59, 10, 10); 
+    background-color: white;
+    border-radius: 5px;
+}
